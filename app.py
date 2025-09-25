@@ -37,7 +37,7 @@ def main():
         if not text_input:
             st.warning("Please enter or upload some text to analyze.")
         else:
-            st.info("This is a demo version. In the full version, this would analyze your text using advanced AI models.")
+           # st.info("This is a demo version. In the full version, this would analyze your text using advanced AI models.")
             
             # Simulated results for demo purposes
             if task in ["Both", "Opinion Mining"]:
